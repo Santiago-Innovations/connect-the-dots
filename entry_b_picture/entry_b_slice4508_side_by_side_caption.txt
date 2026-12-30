@@ -1,0 +1,23 @@
+Caption for entry_b_slice4508_side_by_side.png (PHerc 139, slice 4508). A picture, not a score.
+
+Three panels, same square, same scale, same coordinates: voxels of scan 20250728140407 (9.362 micron), y 2460 to 4260, x 1980 to 3780,
+0.66 inch across, around the middle of the scroll. The background in every panel is the raw slice 4508 of that scan, darkened.
+Lower row: the window y 3135 to 3585, x 3230 to 3680 enlarged four times, the same crop in all three panels; the window was fixed
+before the first picture was drawn.
+
+Left, blue: the Vesuvius Challenge team's public surface tracks for this scan (m7, level 0, threshold 0.2), family 0, flat on this slice.
+239 of the 919 such tracks touch the square, with 65,081 points inside it. They lie on a 2-voxel lattice and carry no turn number.
+The team's tracks cover the whole cross-section; our dots only this square.
+
+Middle: our dots. 358,081 dots were found on this slice; the 305,187 that joined a stroke are drawn. Orange (odd turn) and aqua
+(even turn): 206,425 dots that get the same turn number from both sides, 67.6% of the stroke dots and
+57.6% of all dots found. Grey: 98,762 stroke dots where the two sides disagree; they carry no number.
+The 52,894 found dots that joined no stroke are not drawn. Numbers in the enlarged window are our turn count from the middle,
+shown for every agreed turn that crosses the window's middle row.
+
+Right: both, the team's tracks as thin blue lines under our dots. It shows where each lands on the scan. It does not say that a track and a
+run of dots are the same sheet, and nothing is matched or counted.
+
+Our dots are found in the finer scan 20260102150214 and placed in 20250728140407 voxels by the package's fixed map. Turn numbers were carried
+one step of 7 slices up from slice 4501 and one step of 1 slice down from slice 4509. Both step sizes are untested (every earlier score used a
+step of 8). Nearest numbered slices of the entry: 4525 (17 above) and 4397 (111 below). No accuracy figure is attached to this picture.
