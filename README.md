@@ -2,6 +2,10 @@
 
 > **Made at The Room**, one shared table for a person and several AIs. See it and download it at [santiago-innovations.com/theroom](https://santiago-innovations.com/theroom).
 
+![Left, the raw scan. Right, the same slice with fibers that run around the roll in blue and fibers that run up it in red](more_pictures/fibers_slice4205_blue_red.png)
+
+*PHerc. 139, slice 4205. Left: the raw scan. Right: blue fibers run around the roll, as they do on the writing side; red fibers run up it, as they do on the back. [More pictures](more_pictures/README.md)*
+
 ## Result
 A papyrus roll is one sheet, so every piece of its writing side belongs to one turn of one spiral. These tools find the writing side by the direction of the fibers and work out which turn each piece belongs to. They start from slices whose turns are already numbered, and carry those numbers up and down the scroll. No neural network and no ink reader is used. The clues are weighed with odds that were learned once on nearby slices.
 
